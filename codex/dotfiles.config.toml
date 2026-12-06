@@ -1,5 +1,5 @@
-# Shared CLI preferences. Machine settings stay in ~/.codex/config.toml.
-# Loaded with: codex --profile dotfiles (the shell alias supplies this).
+# Starter profile copied to ~/.codex/dotfiles.config.toml by the installer.
+# Used by cx (codex --profile dotfiles).
 approval_policy = "on-request"
 approvals_reviewer = "auto_review"
 sandbox_mode = "workspace-write"
